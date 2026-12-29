@@ -11,7 +11,7 @@
 </div>
 
 > [!NOTE]
-> **新しい版は、まだダウンロードできません。** 4.14.1 まで完成し、公開前の確認をしています。準備ができたら [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases) に置きます。
+> **新しい版は、まだダウンロードできません。** 4.15.1 まで完成し、公開前の確認をしています。準備ができたら [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases) に置きます。
 
 MangaTL は、日本語の漫画を中国語と英語に訳すソフトです。画面は日本語・中国語・英語に切り替えられます。
 
@@ -51,7 +51,7 @@ MangaTL は、日本語の漫画を中国語と英語に訳すソフトです。
 
 画面のテーマも選べます。標準は「本の巣・ひる」です。
 
-<img src="images/ja/themes.jpg" alt="6 種類のテーマの校正ページ">
+<img src="images/ja/themes.jpg" alt="6 種類のテーマのホーム画面">
 
 ## 入れる前に
 

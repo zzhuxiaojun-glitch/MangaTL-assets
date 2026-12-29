@@ -11,7 +11,7 @@
 </div>
 
 > [!NOTE]
-> **新版还没有开放下载。** 安装包已经做到 4.14.1，正在做发布前的检查，好了会放在 [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases)。
+> **新版还没有开放下载。** 安装包已经做到 4.15.1，正在做发布前的检查，好了会放在 [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases)。
 
 ## 效果
 
@@ -50,7 +50,7 @@
 
 界面外观可以换，默认是「鼠鼠书窝」的白天版：
 
-<img src="images/themes.jpg" alt="六种外观的审校页截图">
+<img src="images/themes.jpg" alt="六套主题的首页截图">
 
 ## 安装前看一眼
 

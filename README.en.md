@@ -11,7 +11,7 @@
 </div>
 
 > [!NOTE]
-> **The new version is not available for download yet.** Version 4.14.1 is built and going through final checks. It will appear under [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases).
+> **The new version is not available for download yet.** Version 4.15.1 is built and going through final checks. It will appear under [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases).
 
 MangaTL translates Japanese manga into English and Chinese. The interface is available in English, Japanese and Chinese.
 
@@ -51,7 +51,7 @@ You can stop and make changes at any step. The [user guide](docs/guide.en.md) co
 
 You can also change the look. The default is Book Nest · Day.
 
-<img src="images/en/themes.jpg" alt="The review page in six themes">
+<img src="images/en/themes.jpg" alt="The home page in six themes">
 
 ## Before you install
 
