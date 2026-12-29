@@ -1,88 +1,98 @@
 <div align="center">
 
-<img src="images/icon.png" width="112" alt="MangaTL 图标">
+<img src="images/banner.jpg" alt="MangaTL：生肉进，熟肉出">
 
-# MangaTL
+**日文漫画的翻译、去字、嵌字，用一个 Windows 软件做完**
 
-**生肉进，熟肉出**
-
-把日文漫画翻成中文或英文，再嵌回气泡里的 Windows 桌面软件
-
-[看介绍页，拖动试试效果](https://www.manga-re.com/apps/mangatl)
-
-<img src="images/hero.jpg" alt="旧商业街二楼的熟肉编辑部，楼下是烤肉店">
+[介绍页（可以拖动试效果）](https://www.manga-re.com/apps/mangatl) ・ [使用指南](docs/使用指南.md) ・ [提问和建议](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/issues)
 
 </div>
 
-> **下载状态：新版安装包还在整理，暂时没有放出来。**
->
-> 软件目前做到 4.9.1，下面介绍的是这个版本。[Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases) 里的 0.1.0 是 2026 年 6 月的早期版本，很多功能还没有，不建议现在下载。
+> [!NOTE]
+> **新版还没有开放下载。** 安装包已经做到 4.14.0，正在做发布前的检查，好了会放在 [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases)。
+> 那里现有的 0.1.0 是 2026 年 6 月的早期版本，不建议下载。
 
-## 它做什么
+## 效果
 
-<img src="images/before_after.jpg" alt="同一格漫画的三个阶段：日文原稿、去字、中文版">
+<img src="images/before.jpg" alt="同一格漫画的三个阶段：日文原稿、去字、中文版">
 
-放进一话日文漫画，MangaTL 会找出每一处文字，识别、翻译、擦掉原文，再把译文排进气泡。每一步你都可以停下来自己改。
+## 六步做完一话
 
-1. **导入**：jpg、png、webp 图片，或 zip、cbz、cbr、epub、mobi 整话文件。
-2. **识别**：框出文字，按阅读顺序编号，转成日文文本。
-3. **翻译**：用你自己的 Key 做机器初翻，也可以自己写，或交给 AI 助手。
-4. **去字**：擦掉原文，补回背景；漏掉或擦过头的地方用画笔修。
-5. **嵌字**：译文按气泡大小排好，字体、字号、位置、角度都能改。
-6. **审校和导出**：原文译文对照着改，最后导出图片或 EPUB。
+<img src="images/steps.jpg" alt="导入、识别、翻译、去字、嵌字、审校导出">
+
+每一步都可以停下来自己改。详细步骤和截图见[使用指南](docs/使用指南.md)。
 
 ## 界面
 
-| 审校：左边看图，右边改译文 | 嵌字编辑器：选哪些地方要去字 |
+**审校**：左边看图，右边改译文。
+
+<img src="images/review.jpg" alt="审校页，左边是中文版漫画，右边是逐句译文">
+
+**对照**：原稿和成品并排，一起放大、一起移动。漏擦、漏翻当场标下来，改完打勾。
+
+<img src="images/compare.jpg" alt="对照视图，正在给一个气泡标问题">
+
+**嵌字编辑器**：点一下气泡就能改字体、字号、描边、角度。
+
+<img src="images/editor.jpg" alt="嵌字编辑器，选中气泡后弹出样式面板">
+
+## 特点
+
+| | |
 |---|---|
-| <img src="images/review.jpg" alt="审校页"> | <img src="images/editor.jpg" alt="嵌字编辑器"> |
+| **擦得干净** | 按字的形状擦，尽量保住气泡边线、网点和人物；没擦好的地方用画笔修 |
+| **排版像汉化组** | 竖排标点、直角引号、换列自动处理；对白、怒吼、心声用不同字体 |
+| **称呼前后一致** | 术语表记人名和招式，人物档案记自称和口头禅，整部作品通用 |
+| **能接 AI 助手** | 在设置里打开后，电脑上的 AI 编程助手可以看图翻译、写回译文、重新嵌字 |
+| **能多人接力** | 一话导出成交接包，对方导入后接着做 |
+| **中日英三语** | 界面有中文、日文、英文；成品可以出中文版和英文版 |
 
-## 用起来方便的地方
+界面外观可以换，默认是「鼠鼠书窝」的白天版：
 
-- **术语表和人物档案**：人名、招式、自称、口头禅记一次，整部作品保持一致。
-- **照人工汉化的习惯排版**：竖排标点、直角引号、换列位置自动处理，对白、大喊、心声用不同字体。
-- **AI 助手可以直接操作**：在设置里打开后，你电脑上的 AI 编程助手能看图翻译、写回译文、重新嵌字。操作说明随软件附带。
-- **能和别人接力**：导出交接包发给对方，导入后接着校对或嵌字。
-- **三种界面语言**：中文、日文、英文。
-- **四套主题**：每套有自己的角色陪你赶稿。
+<img src="images/themes.jpg" alt="六种外观的审校页截图">
 
-## 需要什么
+## 安装前看一眼
 
-- Windows 10 或 11，64 位。
-- 不需要独立显卡；没有显卡时，处理一话会慢一些。
-- 第一次启动要联网，下载识别用的模型，约 500 MB。
+| 项目 | 要求 |
+|---|---|
+| 系统 | Windows 10 或 11，64 位 |
+| 显卡 | 不需要独立显卡 |
+| 联网 | 第一次使用要从 Hugging Face 下载文字识别模型，约 450 MB，之后不用再下 |
+| 费用 | 软件免费。机器初翻要填你自己的翻译 Key，费用按那家服务的规定；不填 Key，其他功能照常用 |
 
-## 费用和隐私
-
-- 软件免费。机器初翻要填你自己的翻译服务 Key，费用按那家服务的规定。不填 Key，其他功能照常能用。
-- 识别、去字、嵌字都在你的电脑上完成，没有账号。
-- 使用机器初翻时，识别出的文字会发给你选的翻译服务。使用 AI 助手时，它能看到你让它处理的页面。
-- API Key、漫画和译稿都存在你自己的电脑上。
+**隐私**：没有账号。识别、去字、嵌字都在你的电脑上完成，漫画、译稿和 Key 也存在本机。只有两种情况会把内容发出去：用机器初翻时，识别出的文字会发给你选的翻译服务；用 AI 助手时，它能看到你让它处理的页面。
 
 ## 常见问题
 
-**机器翻完能直接看吗？**
+<details>
+<summary><b>机器翻完能直接看吗？</b></summary>
+
 看个大概可以。谁在说话、是不是反话、双关怎么翻，机器经常判断错，想要好读还是要审校一遍。
+</details>
 
-**第一次启动很久没反应？**
-多半是在下载模型，时间看网速。下载完以后就不用再等了。
+<details>
+<summary><b>Windows 提示「未知发布者」？</b></summary>
 
-**Windows 提示「未知发布者」？**
-安装包没有购买代码签名，所以会有这个提示。请只从本页的 Releases 下载；不放心就先不要安装。
+安装包没有购买代码签名，所以会有这个提示。请只从本仓库的 Releases 下载；不放心就先不要安装。
+</details>
 
-**译好的漫画在手机上怎么看？**
-可以用同一作者做的安卓阅读器 [LightReader](https://github.com/zzhuxiaojun-glitch/LightReader-Android)。
+<details>
+<summary><b>第一次处理漫画很慢，或者报错？</b></summary>
+
+多半是文字识别模型还没下载好。先确认能打开 [huggingface.co](https://huggingface.co)，再重试一次。
+</details>
+
+<details>
+<summary><b>译好的漫画在手机上怎么看？</b></summary>
+
+导出 EPUB，用同一作者做的安卓阅读器 [LightReader](https://github.com/zzhuxiaojun-glitch/LightReader-Android) 打开。
+</details>
 
 ## 关于这个仓库
 
-这里放软件介绍、安装包，以及软件运行时要下载的文件，不放源码。
-
-Releases 里的 `assets-v1` 是软件自动下载用的，不需要手动下载。
-
-有问题或建议，欢迎到 [Issues](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/issues) 说一声。
-
-## 说明
-
+- 这里放软件介绍、指南、安装包，以及软件运行时要下载的文件，不放 MangaTL 主程序的源码。
+- Releases 里的 `assets-v1` 是给软件用的，不需要手动下载。
 - MangaTL 不提供漫画内容。请只处理你有权使用的作品，发布译稿前先确认授权。
-- 文字检测使用 [comic-text-detector](https://github.com/dmMaze/comic-text-detector)（GPL-3.0），日文识别使用 [manga-ocr](https://github.com/kha-white/manga-ocr)（Apache-2.0）。感谢这些项目的作者。
 - 页面上的角色和示例漫画是 MangaTL 的原创内容。
+
+**用到的开源项目**：文字检测来自 [comic-text-detector](https://github.com/dmMaze/comic-text-detector)（GPL-3.0），做成单独的程序随新版安装包附带，源码在它目录里的 `source.zip`；日文识别用 [manga-ocr](https://github.com/kha-white/manga-ocr)（Apache-2.0）。感谢这些项目的作者。
