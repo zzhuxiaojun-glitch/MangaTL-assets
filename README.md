@@ -1,5 +1,7 @@
 <div align="center">
 
+中文 ・ [日本語](README.ja.md) ・ [English](README.en.md)
+
 <img src="images/banner.jpg" alt="MangaTL：生肉进，熟肉出">
 
 **日文漫画的翻译、去字、嵌字，用一个 Windows 软件做完**
@@ -9,8 +11,7 @@
 </div>
 
 > [!NOTE]
-> **新版还没有开放下载。** 安装包已经做到 4.14.0，正在做发布前的检查，好了会放在 [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases)。
-> 那里现有的 0.1.0 是 2026 年 6 月的早期版本，不建议下载。
+> **新版还没有开放下载。** 安装包已经做到 4.14.1，正在做发布前的检查，好了会放在 [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases)。
 
 ## 效果
 
@@ -57,7 +58,7 @@
 |---|---|
 | 系统 | Windows 10 或 11，64 位 |
 | 显卡 | 不需要独立显卡 |
-| 联网 | 第一次使用要从 Hugging Face 下载文字识别模型，约 450 MB，之后不用再下 |
+| 联网 | 第一次使用要下载文字识别模型，约 450 MB，之后不用再下。连不上 Hugging Face 时会自动换国内地址 |
 | 费用 | 软件免费。机器初翻要填你自己的翻译 Key，费用按那家服务的规定；不填 Key，其他功能照常用 |
 
 **隐私**：没有账号。识别、去字、嵌字都在你的电脑上完成，漫画、译稿和 Key 也存在本机。只有两种情况会把内容发出去：用机器初翻时，识别出的文字会发给你选的翻译服务；用 AI 助手时，它能看到你让它处理的页面。
@@ -79,7 +80,7 @@
 <details>
 <summary><b>第一次处理漫画很慢，或者报错？</b></summary>
 
-多半是文字识别模型还没下载好。先确认能打开 [huggingface.co](https://huggingface.co)，再重试一次。
+第一次要下载约 450 MB 的文字识别模型，首页会显示进度。没下成功就点「重试」，会从断开的地方接着下。
 </details>
 
 <details>
