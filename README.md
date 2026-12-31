@@ -6,12 +6,12 @@
 
 **日文漫画的翻译、去字、嵌字，用一个 Windows 软件做完**
 
-[介绍页（可以拖动试效果）](https://www.manga-re.com/apps/mangatl) ・ [使用指南](docs/使用指南.md) ・ [提问和建议](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/issues)
+[介绍页（可以拖动试效果）](https://www.manga-re.com/apps/mangatl) ・ [使用指南](docs/使用指南.md) ・ [提问和建议](https://github.com/yoyo-owl/MangaTL-assets/issues)
 
 </div>
 
 > [!NOTE]
-> **新版还没有开放下载。** 安装包已经做到 4.15.1，正在做发布前的检查，好了会放在 [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases)。
+> **新版还没有开放下载。** 安装包已经做到 4.15.1，正在做发布前的检查，好了会放在 [Releases](https://github.com/yoyo-owl/MangaTL-assets/releases)。
 
 ## 效果
 
@@ -86,7 +86,7 @@
 <details>
 <summary><b>译好的漫画在手机上怎么看？</b></summary>
 
-导出 EPUB，用同一作者做的安卓阅读器 [LightReader](https://github.com/zzhuxiaojun-glitch/LightReader-Android) 打开。
+导出 EPUB，用同一作者做的安卓阅读器 [LightReader](https://github.com/yoyo-owl/LightReader-Android) 打开。
 </details>
 
 ## 关于这个仓库

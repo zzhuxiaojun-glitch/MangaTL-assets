@@ -6,12 +6,12 @@
 
 **Translate, clean and typeset Japanese manga in one Windows app**
 
-[Introduction (in Chinese)](https://www.manga-re.com/apps/mangatl) ・ [User guide](docs/guide.en.md) ・ [Questions and ideas](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/issues)
+[Introduction (in Chinese)](https://www.manga-re.com/apps/mangatl) ・ [User guide](docs/guide.en.md) ・ [Questions and ideas](https://github.com/yoyo-owl/MangaTL-assets/issues)
 
 </div>
 
 > [!NOTE]
-> **The new version is not available for download yet.** Version 4.15.1 is built and going through final checks. It will appear under [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases).
+> **The new version is not available for download yet.** Version 4.15.1 is built and going through final checks. It will appear under [Releases](https://github.com/yoyo-owl/MangaTL-assets/releases).
 
 MangaTL translates Japanese manga into English and Chinese. The interface is available in English, Japanese and Chinese.
 
@@ -87,7 +87,7 @@ The first run downloads a text recognition model of about 450 MB. The home page 
 <details>
 <summary><b>How do I read the result on my phone?</b></summary>
 
-Export an EPUB and open it in [LightReader](https://github.com/zzhuxiaojun-glitch/LightReader-Android), an Android reader by the same author.
+Export an EPUB and open it in [LightReader](https://github.com/yoyo-owl/LightReader-Android), an Android reader by the same author.
 </details>
 
 ## About this repository

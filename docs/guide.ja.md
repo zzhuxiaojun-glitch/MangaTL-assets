@@ -83,4 +83,4 @@
 
 **そのほか**
 
-[Issues](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/issues) に、バージョン、どこまで進めたか、表示されたメッセージを書いてください。著作権のある漫画のページは載せないでください。
+[Issues](https://github.com/yoyo-owl/MangaTL-assets/issues) に、バージョン、どこまで進めたか、表示されたメッセージを書いてください。著作権のある漫画のページは載せないでください。

@@ -6,12 +6,12 @@
 
 **日本語漫画の翻訳・文字消し・写植を、ひとつの Windows ソフトで**
 
-[紹介ページ（中国語）](https://www.manga-re.com/apps/mangatl) ・ [使い方ガイド](docs/guide.ja.md) ・ [質問・要望](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/issues)
+[紹介ページ（中国語）](https://www.manga-re.com/apps/mangatl) ・ [使い方ガイド](docs/guide.ja.md) ・ [質問・要望](https://github.com/yoyo-owl/MangaTL-assets/issues)
 
 </div>
 
 > [!NOTE]
-> **新しい版は、まだダウンロードできません。** 4.15.1 まで完成し、公開前の確認をしています。準備ができたら [Releases](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/releases) に置きます。
+> **新しい版は、まだダウンロードできません。** 4.15.1 まで完成し、公開前の確認をしています。準備ができたら [Releases](https://github.com/yoyo-owl/MangaTL-assets/releases) に置きます。
 
 MangaTL は、日本語の漫画を中国語と英語に訳すソフトです。画面は日本語・中国語・英語に切り替えられます。
 
@@ -87,7 +87,7 @@ MangaTL は、日本語の漫画を中国語と英語に訳すソフトです。
 <details>
 <summary><b>訳した漫画をスマホで読むには？</b></summary>
 
-EPUB で書き出し、同じ作者の Android 用リーダー [LightReader](https://github.com/zzhuxiaojun-glitch/LightReader-Android) で開けます。
+EPUB で書き出し、同じ作者の Android 用リーダー [LightReader](https://github.com/yoyo-owl/LightReader-Android) で開けます。
 </details>
 
 ## このリポジトリについて

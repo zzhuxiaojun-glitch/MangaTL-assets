@@ -85,4 +85,4 @@ The image was made before your change. Click “Render page”, or “Render all
 
 **Anything else**
 
-Open an [issue](https://github.com/zzhuxiaojun-glitch/MangaTL-assets/issues) with your version number, what you were doing and the message you saw. Please do not upload copyrighted manga pages.
+Open an [issue](https://github.com/yoyo-owl/MangaTL-assets/issues) with your version number, what you were doing and the message you saw. Please do not upload copyrighted manga pages.
